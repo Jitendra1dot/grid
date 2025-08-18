@@ -18,34 +18,35 @@ class App extends Component {
         <section>
           {/* Each card displays an image and a label/title below it */}
           <div className="card">
-  <img src="/1.jpeg" alt="Project One" />
+  <img src={`${import.meta.env.BASE_URL}1.jpeg`} alt="Project One" />
   <label>Project One</label>
 </div>
 
 <div className="card">
-  <img src="/2.jpeg" alt="Project Two" />
+  <img src={`${import.meta.env.BASE_URL}2.jpeg`} alt="Project Two" />
   <label>Project Two</label>
 </div>
 
 <div className="card">
-  <img src="/3.jpeg" alt="Project Three" />
+  <img src={`${import.meta.env.BASE_URL}3.jpeg`} alt="Project Three" />
   <label>Project Three</label>
 </div>
 
 <div className="card">
-  <img src="/4.jpeg" alt="Project Four" />
+  <img src={`${import.meta.env.BASE_URL}4.jpeg`} alt="Project Four" />
   <label>Project Four</label>
 </div>
 
 <div className="card">
-  <img src="/5.jpeg" alt="Project Five" />
+  <img src={`${import.meta.env.BASE_URL}5.jpeg`} alt="Project Five" />
   <label>Project Five</label>
 </div>
 
 <div className="card">
-  <img src="/6.jpeg" alt="Project Six" />
+  <img src={`${import.meta.env.BASE_URL}6.jpeg`} alt="Project Six" />
   <label>Project Six</label>
 </div>
+
 
         </section>
 
